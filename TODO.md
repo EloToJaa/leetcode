@@ -6,7 +6,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 
 - [x] [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array) — Easy
 - [x] [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) — Easy
-- [ ] [2402. Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii) — Hard
+- [x] [2402. Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii) — Hard
 - [ ] [701. Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) — Medium
 - [ ] [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) — Easy
 - [ ] [135. Candy](https://leetcode.com/problems/candy) — Hard
