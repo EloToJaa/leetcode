@@ -49,21 +49,12 @@
 # 	str1 and str2 consist of English uppercase letters.
 # 
  
+from math import gcd
+
 
 class Solution:
     def gcdOfStrings(self, str1: str, str2: str) -> str:
-        if len(str2) > len(str1):
-            str1, str2 = str2, str1
+        if str1 + str2 != str2 + str1:
+            return ""
 
-        curr = ""
-        ans = ""
-        for i in range(len(str1)):
-            curr += str1[i]
-
-            if len(str1) % (i + 1) > 0 or len(str2) % (i + 1) > 0:
-                continue
-            
-            s1_m, s2_m = len(str1) // (i + 1), len(str2) // (i + 1)
-            if curr * s1_m == str1 and curr * s2_m == str2:
-                ans = curr[:]
-        return ans
+        return str1[:gcd(len(str1), len(str2))]
