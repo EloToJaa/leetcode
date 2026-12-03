@@ -5,7 +5,7 @@
 Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetcode250), sorted by how recently Google asked them (last 30 days, 3 months, 6 months, older, never), then by Google frequency. Data from [company-wise LeetCode data](https://github.com/liquidslr/leetcode-company-wise-problems). Premium problems are marked with 🔒.
 
 - [x] [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array) — Easy
-- [ ] [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) — Easy
+- [x] [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) — Easy
 - [ ] [2402. Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii) — Hard
 - [ ] [701. Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) — Medium
 - [ ] [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) — Easy
