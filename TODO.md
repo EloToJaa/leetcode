@@ -9,7 +9,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [2402. Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii) — Hard
 - [x] [701. Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree) — Medium
 - [x] [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) — Easy
-- [ ] [135. Candy](https://leetcode.com/problems/candy) — Hard
+- [x] [135. Candy](https://leetcode.com/problems/candy) — Hard
 - [ ] [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) — Easy
 - [ ] [229. Majority Element II](https://leetcode.com/problems/majority-element-ii) — Medium
 - [ ] [680. Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) — Easy
