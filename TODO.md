@@ -11,7 +11,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately) — Easy
 - [x] [135. Candy](https://leetcode.com/problems/candy) — Hard
 - [x] [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) — Easy
-- [ ] [229. Majority Element II](https://leetcode.com/problems/majority-element-ii) — Medium
+- [x] [229. Majority Element II](https://leetcode.com/problems/majority-element-ii) — Medium
 - [ ] [680. Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) — Easy
 - [ ] [658. Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements) — Medium
 - [ ] [901. Online Stock Span](https://leetcode.com/problems/online-stock-span) — Medium
