@@ -13,7 +13,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) — Easy
 - [x] [229. Majority Element II](https://leetcode.com/problems/majority-element-ii) — Medium
 - [x] [680. Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) — Easy
-- [ ] [658. Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements) — Medium
+- [x] [658. Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements) — Medium
 - [ ] [901. Online Stock Span](https://leetcode.com/problems/online-stock-span) — Medium
 - [ ] [460. LFU Cache](https://leetcode.com/problems/lfu-cache) — Hard
 - [ ] [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) — Easy
