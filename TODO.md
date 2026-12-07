@@ -15,7 +15,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [680. Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) — Easy
 - [x] [658. Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements) — Medium
 - [x] [901. Online Stock Span](https://leetcode.com/problems/online-stock-span) — Medium
-- [ ] [460. LFU Cache](https://leetcode.com/problems/lfu-cache) — Hard
+- [x] [460. LFU Cache](https://leetcode.com/problems/lfu-cache) — Hard
 - [ ] [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) — Easy
 - [ ] [77. Combinations](https://leetcode.com/problems/combinations) — Medium
 - [ ] [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees) — Medium
