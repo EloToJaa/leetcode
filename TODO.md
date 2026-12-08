@@ -28,7 +28,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [374. Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower) — Easy
 - [x] [682. Baseball Game](https://leetcode.com/problems/baseball-game) — Easy
 - [x] [1140. Stone Game II](https://leetcode.com/problems/stone-game-ii) — Medium
-- [ ] [279. Perfect Squares](https://leetcode.com/problems/perfect-squares) — Medium
+- [x] [279. Perfect Squares](https://leetcode.com/problems/perfect-squares) — Medium
 - [ ] [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) — Easy
 - [ ] [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) — Medium
 - [ ] [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision) — Medium
