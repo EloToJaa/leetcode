@@ -24,7 +24,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [1094. Car Pooling](https://leetcode.com/problems/car-pooling) — Medium
 - [x] [1406. Stone Game III](https://leetcode.com/problems/stone-game-iii) — Hard
 - [x] [463. Island Perimeter](https://leetcode.com/problems/island-perimeter) — Easy
-- [ ] [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray) — Medium
+- [x] [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray) — Medium
 - [ ] [374. Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower) — Easy
 - [ ] [682. Baseball Game](https://leetcode.com/problems/baseball-game) — Easy
 - [ ] [1140. Stone Game II](https://leetcode.com/problems/stone-game-ii) — Medium
