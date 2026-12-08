@@ -17,7 +17,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [901. Online Stock Span](https://leetcode.com/problems/online-stock-span) — Medium
 - [x] [460. LFU Cache](https://leetcode.com/problems/lfu-cache) — Hard
 - [x] [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) — Easy
-- [ ] [77. Combinations](https://leetcode.com/problems/combinations) — Medium
+- [x] [77. Combinations](https://leetcode.com/problems/combinations) — Medium
 - [ ] [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees) — Medium
 - [ ] [877. Stone Game](https://leetcode.com/problems/stone-game) — Medium
 - [ ] [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) — Medium
