@@ -26,7 +26,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [463. Island Perimeter](https://leetcode.com/problems/island-perimeter) — Easy
 - [x] [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray) — Medium
 - [x] [374. Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower) — Easy
-- [ ] [682. Baseball Game](https://leetcode.com/problems/baseball-game) — Easy
+- [x] [682. Baseball Game](https://leetcode.com/problems/baseball-game) — Easy
 - [ ] [1140. Stone Game II](https://leetcode.com/problems/stone-game-ii) — Medium
 - [ ] [279. Perfect Squares](https://leetcode.com/problems/perfect-squares) — Medium
 - [ ] [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) — Easy
