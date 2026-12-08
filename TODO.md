@@ -20,7 +20,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [77. Combinations](https://leetcode.com/problems/combinations) — Medium
 - [x] [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees) — Medium
 - [x] [877. Stone Game](https://leetcode.com/problems/stone-game) — Medium
-- [ ] [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) — Medium
+- [x] [304. Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable) — Medium
 - [ ] [1094. Car Pooling](https://leetcode.com/problems/car-pooling) — Medium
 - [ ] [1406. Stone Game III](https://leetcode.com/problems/stone-game-iii) — Hard
 - [ ] [463. Island Perimeter](https://leetcode.com/problems/island-perimeter) — Easy
