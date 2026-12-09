@@ -33,7 +33,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) — Medium
 - [x] [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision) — Medium
 - [x] [71. Simplify Path](https://leetcode.com/problems/simplify-path) — Medium
-- [ ] [399. Evaluate Division](https://leetcode.com/problems/evaluate-division) — Medium
+- [x] [399. Evaluate Division](https://leetcode.com/problems/evaluate-division) — Medium
 - [ ] [1834. Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu) — Medium
 - [ ] [377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv) — Medium
 - [ ] [47. Permutations II](https://leetcode.com/problems/permutations-ii) — Medium
