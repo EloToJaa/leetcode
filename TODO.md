@@ -31,7 +31,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [279. Perfect Squares](https://leetcode.com/problems/perfect-squares) — Medium
 - [x] [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues) — Easy
 - [x] [81. Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) — Medium
-- [ ] [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision) — Medium
+- [x] [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision) — Medium
 - [ ] [71. Simplify Path](https://leetcode.com/problems/simplify-path) — Medium
 - [ ] [399. Evaluate Division](https://leetcode.com/problems/evaluate-division) — Medium
 - [ ] [1834. Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu) — Medium
