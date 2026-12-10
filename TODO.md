@@ -40,7 +40,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [168. Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title) — Easy
 - [x] [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal) — Easy
 - [x] [337. House Robber III](https://leetcode.com/problems/house-robber-iii) — Medium
-- [ ] [1137. N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number) — Easy
+- [x] [1137. N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number) — Easy
 - [ ] [860. Lemonade Change](https://leetcode.com/problems/lemonade-change) — Easy
 - [ ] [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii) — Medium
 - [ ] [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii) — Medium

@@ -1,0 +1,44 @@
+# Category: algorithms
+# Level: Easy
+# Percent: 63.034336%
+
+
+
+# The Tribonacci sequence Tn is defined as follows: 
+# 
+# T₀ = 0, T₁ = 1, T₂ = 1, and Tn+3 = Tn + Tn+1 + Tn+2 for n >= 0.
+# 
+# Given n, return the value of Tn.
+# 
+#  
+# Example 1:
+# 
+# Input: n = 4
+# Output: 4
+# Explanation:
+# T_3 = 0 + 1 + 1 = 2
+# T_4 = 1 + 1 + 2 = 4
+# 
+# 
+# Example 2:
+# 
+# Input: n = 25
+# Output: 1389537
+# 
+# 
+#  
+# Constraints:
+# 
+# 
+# 	0 <= n <= 37
+# 	The answer is guaranteed to fit within a 32-bit integer, ie. answer <= 2^31 - 1.
+# 
+ 
+
+class Solution:
+    def tribonacci(self, n: int) -> int:
+        t = [0] * max(n + 1, 3)
+        t[0], t[1], t[2] = 0, 1, 1
+        for i in range(3, n + 1):
+            t[i] = t[i - 3] + t[i - 2] + t[i - 1]
+        return t[n]
