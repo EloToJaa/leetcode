@@ -44,7 +44,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [860. Lemonade Change](https://leetcode.com/problems/lemonade-change) — Easy
 - [x] [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii) — Medium
 - [x] [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii) — Medium
-- [ ] [502. IPO](https://leetcode.com/problems/ipo) — Hard
+- [x] [502. IPO](https://leetcode.com/problems/ipo) — Hard
 - [ ] [698. Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets) — Medium
 - [ ] [427. Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree) — Medium
 - [ ] [706. Design HashMap](https://leetcode.com/problems/design-hashmap) — Easy
