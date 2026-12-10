@@ -51,7 +51,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst) — Medium
 - [x] [1095. Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array) — Hard
 - [x] [140. Word Break II](https://leetcode.com/problems/word-break-ii) — Hard
-- [ ] [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix) — Easy
+- [x] [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix) — Easy
 - [ ] [52. N-Queens II](https://leetcode.com/problems/n-queens-ii) — Hard
 - [ ] [2392. Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions) — Hard
 - [ ] [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge) — Easy
