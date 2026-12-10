@@ -46,7 +46,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii) — Medium
 - [x] [502. IPO](https://leetcode.com/problems/ipo) — Hard
 - [x] [698. Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets) — Medium
-- [ ] [427. Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree) — Medium
+- [x] [427. Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree) — Medium
 - [ ] [706. Design HashMap](https://leetcode.com/problems/design-hashmap) — Easy
 - [ ] [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst) — Medium
 - [ ] [1095. Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array) — Hard
