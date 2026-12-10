@@ -87,57 +87,26 @@ class Node:
 """
 
 class Solution:
-    def sumRegion(self, row1: int, col1: int, row2: int, col2: int) -> int:
-        p = self.prefix
-        return (
-            p[row2 + 1][col2 + 1]
-            - p[row1][col2 + 1]
-            - p[row2 + 1][col1]
-            + p[row1][col1]
-        )
-
     def construct(self, grid: list[list[int]]) -> Node:
-        R, C = len(grid), len(grid[0])
-        self.prefix = [[0] * (C + 1) for _ in range(R + 1)]
-        for i in range(R):
-            for j in range(C):
-                self.prefix[i + 1][j + 1] = (
-                    grid[i][j]
-                    + self.prefix[i][j + 1]
-                    + self.prefix[i + 1][j]
-                    - self.prefix[i][j]
-                )
+        def dfs(r, c, size):
+            if size == 1:
+                return Node(bool(grid[r][c]), True, None, None, None, None)
 
-        
-        root = Node(False, False, None, None, None, None)
+            half = size // 2
+            tl = dfs(r, c, half)
+            tr = dfs(r, c + half, half)
+            bl = dfs(r + half, c, half)
+            br = dfs(r + half, c + half, half)
 
-        def dfs(node, row1, col1, row2, col2):
-            reg_sum = self.sumRegion(row1, col1, row2, col2)
-            if reg_sum == 0:
-                node.val = False
-                node.isLeaf = True
-                return
-            if reg_sum == (row2 - row1 + 1) * (col2 - col1 + 1):
-                node.val = True
-                node.isLeaf = True
-                return
+            if (
+                tl.isLeaf
+                and tr.isLeaf
+                and bl.isLeaf
+                and br.isLeaf
+                and tl.val == tr.val == bl.val == br.val
+            ):
+                return tl
 
-            mid_r = (row1 + row2) // 2
-            mid_c = (col1 + col2) // 2
+            return Node(False, False, tl, tr, bl, br)
 
-            node.isLeaf = False
-
-            node.topLeft = Node(False, False, None, None, None, None)
-            dfs(node.topLeft, row1, col1, mid_r, mid_c)
-
-            node.topRight = Node(False, False, None, None, None, None)
-            dfs(node.topRight, row1, mid_c + 1, mid_r, col2)
-
-            node.bottomLeft = Node(False, False, None, None, None, None)
-            dfs(node.bottomLeft, mid_r + 1, col1, row2, mid_c)
-
-            node.bottomRight = Node(False, False, None, None, None, None)
-            dfs(node.bottomRight, mid_r + 1, mid_c + 1, row2, col2)
-
-        dfs(root, 0, 0, R - 1, C - 1)
-        return root
+        return dfs(0, 0, len(grid))
