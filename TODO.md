@@ -48,7 +48,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [698. Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets) — Medium
 - [x] [427. Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree) — Medium
 - [x] [706. Design HashMap](https://leetcode.com/problems/design-hashmap) — Easy
-- [ ] [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst) — Medium
+- [x] [450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst) — Medium
 - [ ] [1095. Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array) — Hard
 - [ ] [140. Word Break II](https://leetcode.com/problems/word-break-ii) — Hard
 - [ ] [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix) — Easy
