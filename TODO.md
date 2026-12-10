@@ -42,7 +42,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [337. House Robber III](https://leetcode.com/problems/house-robber-iii) — Medium
 - [x] [1137. N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number) — Easy
 - [x] [860. Lemonade Change](https://leetcode.com/problems/lemonade-change) — Easy
-- [ ] [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii) — Medium
+- [x] [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii) — Medium
 - [ ] [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii) — Medium
 - [ ] [502. IPO](https://leetcode.com/problems/ipo) — Hard
 - [ ] [698. Partition to K Equal Sum Subsets](https://leetcode.com/problems/partition-to-k-equal-sum-subsets) — Medium
