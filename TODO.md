@@ -56,7 +56,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [2392. Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions) — Hard
 - [x] [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge) — Easy
 - [x] [705. Design HashSet](https://leetcode.com/problems/design-hashset) — Easy
-- [ ] [201. Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range) — Medium
+- [x] [201. Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range) — Medium
 - [ ] [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) — Easy
 - [ ] [1863. Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals) — Easy
 - [ ] [649. Dota2 Senate](https://leetcode.com/problems/dota2-senate) — Medium
