@@ -4,7 +4,7 @@
 
 Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetcode250), sorted by how recently Google asked them (last 30 days, 3 months, 6 months, older, never), then by Google frequency. Data from [company-wise LeetCode data](https://github.com/liquidslr/leetcode-company-wise-problems).
 
-- [ ] [1325. Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value) — Medium
+- [x] [1325. Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value) — Medium
 - [ ] [2707. Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string) — Medium
 - [ ] [473. Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square) — Medium
 - [ ] [752. Open the Lock](https://leetcode.com/problems/open-the-lock) — Medium
