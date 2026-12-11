@@ -54,7 +54,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix) — Easy
 - [x] [52. N-Queens II](https://leetcode.com/problems/n-queens-ii) — Hard
 - [x] [2392. Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions) — Hard
-- [ ] [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge) — Easy
+- [x] [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge) — Easy
 - [ ] [705. Design HashSet](https://leetcode.com/problems/design-hashset) — Easy
 - [ ] [201. Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range) — Medium
 - [ ] [145. Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal) — Easy
