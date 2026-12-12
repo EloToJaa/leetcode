@@ -8,7 +8,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [2707. Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string) — Medium
 - [x] [473. Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square) — Medium
 - [x] [752. Open the Lock](https://leetcode.com/problems/open-the-lock) — Medium
-- [ ] [1462. Course Schedule IV](https://leetcode.com/problems/course-schedule-iv) — Medium
+- [x] [1462. Course Schedule IV](https://leetcode.com/problems/course-schedule-iv) — Medium
 - [ ] [3133. Minimum Array End](https://leetcode.com/problems/minimum-array-end) — Medium
 - [ ] [895. Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack) — Hard
 - [x] [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary) — Easy
