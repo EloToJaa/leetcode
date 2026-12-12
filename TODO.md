@@ -6,7 +6,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 
 - [x] [1325. Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value) — Medium
 - [x] [2707. Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string) — Medium
-- [ ] [473. Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square) — Medium
+- [x] [473. Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square) — Medium
 - [ ] [752. Open the Lock](https://leetcode.com/problems/open-the-lock) — Medium
 - [ ] [1462. Course Schedule IV](https://leetcode.com/problems/course-schedule-iv) — Medium
 - [ ] [3133. Minimum Array End](https://leetcode.com/problems/minimum-array-end) — Medium
