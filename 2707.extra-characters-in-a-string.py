@@ -36,26 +36,42 @@
 # 
  
 
+from collections import defaultdict
+
+
+class TrieNode:
+    def __init__(self) -> None:
+        self.children = defaultdict(TrieNode)
+        self.end = False
+
+
+class Trie:
+    def __init__(self, words):
+        self.root = TrieNode()
+        for word in words:
+            self.insert(word)
+
+    def insert(self, word):
+        node = self.root
+        for ch in word:
+            node = node.children[ch]
+        node.end = True
+
+
 class Solution:
     def minExtraChar(self, s: str, dictionary: list[str]) -> int:
-        trie = {}
-        for word in dictionary:
-            node = trie
-            for ch in word:
-                node = node.setdefault(ch, {})
-            node["#"] = True
-
+        trie = Trie(dictionary)
         n = len(s)
         dp = [0] * (n + 1)
 
         for i in range(n - 1, -1, -1):
             dp[i] = 1 + dp[i + 1]
-            node = trie
+            node = trie.root
             for j in range(i, n):
-                if s[j] not in node:
+                if s[j] not in node.children:
                     break
-                node = node[s[j]]
-                if "#" in node and dp[j + 1] < dp[i]:
-                    dp[i] = dp[j + 1]
+                node = node.children[s[j]]
+                if node.end:
+                    dp[i] = min(dp[i], dp[j + 1])
 
         return dp[0]
