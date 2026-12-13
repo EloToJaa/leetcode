@@ -16,4 +16,4 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [978. Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray) — Medium
 - [x] [1405. Longest Happy String](https://leetcode.com/problems/longest-happy-string) — Medium
 - [x] [2807. Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list) — Medium
-- [ ] [2709. Greatest Common Divisor Traversal](https://leetcode.com/problems/greatest-common-divisor-traversal) — Hard
+- [x] [2709. Greatest Common Divisor Traversal](https://leetcode.com/problems/greatest-common-divisor-traversal) — Hard
