@@ -12,7 +12,7 @@ Unsolved problems from the [NeetCode 250](https://neetcode.io/practice?tab=neetc
 - [x] [3133. Minimum Array End](https://leetcode.com/problems/minimum-array-end) — Medium
 - [x] [895. Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack) — Hard
 - [x] [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary) — Easy
-- [ ] [1489. Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) — Hard
+- [x] [1489. Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) — Hard
 - [ ] [978. Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray) — Medium
 - [ ] [1405. Longest Happy String](https://leetcode.com/problems/longest-happy-string) — Medium
 - [ ] [2807. Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list) — Medium
