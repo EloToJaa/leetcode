@@ -94,9 +94,9 @@ class Solution:
             uf = UnionFind(n)
             uf.union(u, v)
             weight = w
-            for a, b, w, j in edges:
+            for a, b, d, j in edges:
                 if uf.union(a, b):
-                    weight += w
+                    weight += d
             if weight == mst_weight:
                 pseudo.append(i)
 
